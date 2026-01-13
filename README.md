@@ -48,7 +48,7 @@ This tool aims to simulate real interview scenarios — users speak (voice), ans
 
 
 # Clone the repo  
-git clone https://github.com/Anshag45/AI_PrepWell.git  
+git clone https://github.com/KillerHeller6203/AI_PrepWell.git
 cd AI_PrepWell  
 
 # Install dependencies  
