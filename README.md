@@ -101,5 +101,5 @@ Once the server is running, open your browser and go to http://localhost:3000 to
   Please ensure code style consistency (TypeScript, React best practices) and update dependencies as needed.
   
   🙌 Acknowledgements
-  Built by Ansh Agarwal with React/Next.js, Firebase, Vapi AI & Google Gemini.
+  Built by Sounak Dutta with React/Next.js, Firebase, Vapi AI & Google Gemini.
   Inspired by common interview-prep needs of students and job-seekers.
